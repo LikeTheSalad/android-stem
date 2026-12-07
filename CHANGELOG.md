@@ -3,6 +3,29 @@ Change Log
 
 <!-- CHANGELOG_INSERT -->
 
+## Version 3.3.7 (2026-12-01)
+
+* Update Gradle to v9.9.3 ([#378](https://github.com/LikeTheSalad/android-stem/pull/378))
+* Update dependency com.android.tools.build:gradle to v9.5.3 ([#377](https://github.com/LikeTheSalad/android-stem/pull/377))
+* Update android to v9.5.3 ([#376](https://github.com/LikeTheSalad/android-stem/pull/376))
+* Update dependency com.android.tools.build:gradle to v9.5.2 ([#375](https://github.com/LikeTheSalad/android-stem/pull/375))
+* Update android to v9.5.2 ([#374](https://github.com/LikeTheSalad/android-stem/pull/374))
+* Update Gradle to v9.9.2 ([#373](https://github.com/LikeTheSalad/android-stem/pull/373))
+* Raise demo build heap for Robolectric tests ([#372](https://github.com/LikeTheSalad/android-stem/pull/372))
+* Update dependency org.robolectric:robolectric to v4.18.1 ([#371](https://github.com/LikeTheSalad/android-stem/pull/371))
+* Update plugin wire to v7.2.2 ([#370](https://github.com/LikeTheSalad/android-stem/pull/370))
+* Update dependency io.mockk:mockk to v1.14.12 ([#369](https://github.com/LikeTheSalad/android-stem/pull/369))
+* Update Gradle to v9.9.1 ([#368](https://github.com/LikeTheSalad/android-stem/pull/368))
+* Update dependency com.android.tools.build:gradle to v9.5.1 ([#367](https://github.com/LikeTheSalad/android-stem/pull/367))
+* Update dependency com.android.tools.build:gradle to v9.5.0 ([#366](https://github.com/LikeTheSalad/android-stem/pull/366))
+* Update android to v9.5.1 ([#365](https://github.com/LikeTheSalad/android-stem/pull/365))
+* Update plugin wire to v7.1.2 ([#364](https://github.com/LikeTheSalad/android-stem/pull/364))
+* Update plugin wire to v7.1.1 ([#363](https://github.com/LikeTheSalad/android-stem/pull/363))
+* Update dependency com.google.code.gson:gson to v2.15.0 ([#362](https://github.com/LikeTheSalad/android-stem/pull/362))
+* Update Gradle to v9.8.2 ([#361](https://github.com/LikeTheSalad/android-stem/pull/361))
+* Update plugin kotlin to v2.4.21 ([#360](https://github.com/LikeTheSalad/android-stem/pull/360))
+* Update Gradle to v9.8.1 ([#359](https://github.com/LikeTheSalad/android-stem/pull/359))
+
 ## Version 3.3.6 (2026-10-01)
 
 * Update plugin wire to v7.1.0 ([#356](https://github.com/LikeTheSalad/android-stem/pull/356))
